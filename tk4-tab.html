@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TK4 - Tab</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2 style="text-align:center">Tab View</h2>
+
+<div class="menu">
+  <button onclick="openTab('tab1')">Tab 1</button>
+  <button onclick="openTab('tab2')">Tab 2</button>
+  <button onclick="openTab('tab3')">Tab 3</button>
+</div>
+
+<div id="tab1" class="tab-content">Nội dung Tab 1</div>
+<div id="tab2" class="tab-content" style="display:none">Nội dung Tab 2</div>
+<div id="tab3" class="tab-content" style="display:none">Nội dung Tab 3</div>
+
+<script>
+function openTab(tabName) {
+  document.querySelectorAll(".tab-content")
+    .forEach(t => t.style.display = "none");
+  document.getElementById(tabName).style.display = "block";
+}
+</script>
+
+</body>
+</html>

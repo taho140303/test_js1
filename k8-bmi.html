@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>K8 - Tính BMI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="hero">
+    <h1>Bài K8 – Tính BMI</h1>
+    <p>Kiểm tra chỉ số cơ thể</p>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <h2>Nhập thông tin</h2>
+
+      <input id="weight" type="number" step="0.1" placeholder="Cân nặng (kg)">
+      <input id="height" type="number" step="0.01" placeholder="Chiều cao (m)">
+
+      <button onclick="calculateBMI()">Tính BMI</button>
+
+      <p id="result"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
